@@ -1,0 +1,11 @@
+5. Can Closures Cause Memory Leaks?
+
+Yes.
+
+If a closure keeps references to large objects that are no longer needed, those objects cannot be garbage collected until the closure itself becomes unreachable.
+
+6. Are Closures Slow?
+
+No.
+
+Closures are a normal part of JavaScript and are optimized by modern JavaScript engines. They only become a concern if they retain unnecessary data or are overused in performance-critical code.
